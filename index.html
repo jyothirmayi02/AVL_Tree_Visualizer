@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>AVL Tree Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>AVL Tree Visualizer</h1>
+
+    <div class="controls">
+        <input type="number" id="value" placeholder="Enter number">
+        <button onclick="addNode()">Insert</button>
+        <button onclick="resetTree()">Reset</button>
+        <button onclick="undo()">Undo</button>
+<button onclick="redo()">Redo</button>
+    </div>
+
+    <svg id="tree" width="900" height="500"></svg>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
